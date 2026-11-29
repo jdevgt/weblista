@@ -113,12 +113,12 @@
     </style>
 </head>
 
-<body class="bg-surface text-dark antialiased selection:bg-secondary selection:text-dark font-bold">
+<body class="bg-surface text-dark antialiased selection:bg-secondary selection:text-dark font-bold overflow-x-clip">
     <!-- TopNavBar -->
-    <nav class="bg-surface-light/90 backdrop-blur-sm border-b-4 border-border top-0 sticky z-50 bg-surface-light/95">
-        <div class="flex justify-between items-center p-[12px_12px_12px_6px] md:px-gutter md:py-md max-w-container-max mx-auto w-full">
-            <a class="inline-flex items-center shrink-0 hover:opacity-85 transition-opacity" href="index.html">
-                <img src="assets/logo%20header.webp" alt="Weblista" class="h-[2.95rem] md:h-[3.75rem] w-auto">
+    <nav class="bg-surface-light/95 backdrop-blur-sm border-b-4 border-border top-0 sticky z-50 overflow-hidden">
+        <div class="flex justify-between items-center gap-2 p-[12px_12px_12px_6px] md:px-gutter md:py-md max-w-container-max mx-auto w-full overflow-hidden">
+            <a class="inline-flex items-center min-w-0 shrink hover:opacity-85 transition-opacity" href="index.html">
+                <img src="assets/Logotipo%20WEBLISTA%20web.webp" alt="Weblista" class="h-[2rem] sm:h-[2.25rem] md:h-[2.75rem] w-auto max-w-full object-contain">
             </a>
             <div class="hidden md:flex gap-lg items-center font-display text-[16px] tracking-wide uppercase">
                 <a class="hover:text-primary transition-colors" href="index.html#solucion">Solución</a>
@@ -127,8 +127,8 @@
                 <a class="hover:text-primary transition-colors" href="index.html#precios">Precios</a>
                 <a class="hover:text-primary transition-colors" href="index.html#faq">FAQ</a>
             </div>
-            <div class="flex items-center gap-sm">
-                <a class="inline-flex items-center justify-center bg-primary text-dark font-display md:text-[16px] px-sm md:px-md py-sm brutal-border shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] md:shadow-brutal hover:translate-y-1 hover:translate-x-1 hover:shadow-none transition-all uppercase tracking-wide text-[13px]" href="https://mpago.la/2e2Bezw" target="_blank" rel="noopener noreferrer">
+            <div class="flex items-center gap-3.5 md:gap-sm shrink-0">
+                <a class="inline-flex items-center justify-center bg-primary text-dark font-display md:text-[16px] px-sm md:px-md h-[40px] md:h-auto py-0 md:py-sm brutal-border shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] md:shadow-brutal hover:translate-y-1 hover:translate-x-1 hover:shadow-none transition-all uppercase tracking-wide text-[13px]" href="https://mpago.la/2e2Bezw" target="_blank" rel="noopener noreferrer">
                     Suscribirse
                 </a>
                 <button class="md:hidden text-dark p-unit brutal-border bg-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-y-1 hover:translate-x-1 hover:shadow-none transition-all" onclick="document.getElementById('mobile-menu').classList.toggle('open')">
